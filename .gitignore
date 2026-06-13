@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+outputs/
+uploads/
+visualizations/
+
+# Node
+node_modules/

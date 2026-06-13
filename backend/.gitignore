@@ -1,2 +1,11 @@
-echo "app.py" >> .gitignore
-# echo backend/venv_py311/ >> .gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+backend/venv/
+backend/outputs/
+backend/uploads/
+backend/visualizations/
+
+# Node
+node_modules/
